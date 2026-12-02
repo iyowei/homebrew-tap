@@ -15,9 +15,9 @@ brew install iyowei/tap/sweep
 
 | Formula | Version | Platforms | Description |
 | --- | --- | --- | --- |
-| [`codd`](https://github.com/iyowei/clis/tree/main/packages/codd-cli) | `1.7.0` | macOS / Linux | Template-driven MongoDB 9.0 provisioning generator for Podman and Helm |
-| [`fan`](https://github.com/iyowei/clis/tree/main/packages/fan-cli) | `1.10.0` | macOS | Inspect and control Mac fan speeds via AppleSMC IOKit |
-| [`sweep`](https://github.com/iyowei/clis/tree/main/packages/sweep-cli) | `1.1.0` | macOS / Linux | Multi-toolchain workspace cleaner with safe trash support |
+| [`codd`](https://github.com/iyowei/clis/tree/main/packages/codd-cli) | `1.8.0` | macOS / Linux | Template-driven MongoDB 9.0 provisioning generator for Podman and Helm |
+| [`fan`](https://github.com/iyowei/clis/tree/main/packages/fan-cli) | `1.11.0` | macOS | Inspect and control Mac fan speeds via AppleSMC IOKit |
+| [`sweep`](https://github.com/iyowei/clis/tree/main/packages/sweep-cli) | `1.2.0` | macOS / Linux | Multi-toolchain workspace cleaner with safe trash support |
 
 ## Upgrade
 
