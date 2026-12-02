@@ -1,6 +1,6 @@
 # iyowei/homebrew-tap
 
-Official Homebrew tap for CLI tools published from [https://github.com/iyowei/clis](https://github.com/iyowei/clis).
+Official Homebrew tap for tools published by [iyowei](https://github.com/iyowei).
 
 ## Quick Install
 
@@ -15,9 +15,9 @@ brew install iyowei/tap/sweep
 
 | Formula | Version | Platforms | Description |
 | --- | --- | --- | --- |
-| `codd` | `1.6.3` | macOS / Linux | Template-driven MongoDB 9.0 provisioning generator for Podman and Helm |
-| `fan` | `1.9.0` | macOS | Inspect and control Mac fan speeds via AppleSMC IOKit |
-| `sweep` | `1.0.2` | macOS / Linux | Multi-toolchain workspace cleaner with safe trash support |
+| [`codd`](https://github.com/iyowei/clis/tree/main/packages/codd-cli) | `1.6.3` | macOS / Linux | Template-driven MongoDB 9.0 provisioning generator for Podman and Helm |
+| [`fan`](https://github.com/iyowei/clis/tree/main/packages/fan-cli) | `1.9.0` | macOS | Inspect and control Mac fan speeds via AppleSMC IOKit |
+| [`sweep`](https://github.com/iyowei/clis/tree/main/packages/sweep-cli) | `1.0.2` | macOS / Linux | Multi-toolchain workspace cleaner with safe trash support |
 
 ## Upgrade
 
@@ -25,5 +25,3 @@ brew install iyowei/tap/sweep
 brew update
 brew upgrade iyowei/tap/codd iyowei/tap/fan iyowei/tap/sweep
 ```
-
-Each installed CLI also auto-detects its Homebrew Cellar origin when running `<cli> update`.
