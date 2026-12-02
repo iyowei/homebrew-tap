@@ -4,8 +4,8 @@
 class Sweep < Formula
   desc "Multi-toolchain workspace cleaner with safe trash support"
   homepage "https://github.com/iyowei/clis/tree/main/packages/sweep-cli"
-  url "https://registry.npmjs.org/@iyowei/sweep-cli/-/sweep-cli-1.0.2.tgz"
-  sha256 "7032285996f94d8068ee9f21acb4a410c11b673fe0c41604309113f36c47d1e0"
+  url "https://registry.npmjs.org/@iyowei/sweep-cli/-/sweep-cli-1.1.0.tgz"
+  sha256 "638686bde6f764774d54e14ee6c78acb166271858dfcc842265fc07d4ec0a893"
   license "MIT"
 
   depends_on "bun"
