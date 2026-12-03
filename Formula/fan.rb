@@ -4,8 +4,8 @@
 class Fan < Formula
   desc "Inspect and control Mac fan speeds via AppleSMC IOKit"
   homepage "https://github.com/iyowei/clis/tree/main/packages/fan-cli"
-  url "https://registry.npmjs.org/@iyowei/fan-cli/-/fan-cli-1.11.1.tgz"
-  sha256 "c0f1e7ce84ba9db56e9f8aae2dd87e2e5ec710464e01a8d5cacbefc4d2537008"
+  url "https://registry.npmjs.org/@iyowei/fan-cli/-/fan-cli-1.12.0.tgz"
+  sha256 "2b2ea0260cc88aab962ae4adcd26c85010e9565522ff88c973ff473ffc9fe0ca"
   license "MIT"
 
   depends_on "bun"
@@ -27,8 +27,7 @@ class Fan < Formula
 
   def caveats
     <<~EOS
-      fan requires macOS /usr/bin/python3 (on a fresh Mac, run `xcode-select --install` first).
-      fan reads AppleSMC sensors directly without sudo.
+      fan reads AppleSMC sensors directly without sudo (zero Python / Xcode CLT dependency).
       Your first persisted write (`fan set`, `fan max`, or `fan min`) elevates once via sudo
       to install the background LaunchDaemon (`com.iyowei.fan`) for reboot and wake restore.
       To restore automatic fan control and remove the daemon before uninstalling, run:
