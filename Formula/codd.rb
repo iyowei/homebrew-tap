@@ -4,8 +4,8 @@
 class Codd < Formula
   desc "Template-driven MongoDB 9.0 provisioning generator for Podman and Helm"
   homepage "https://github.com/iyowei/clis/tree/main/packages/codd-cli"
-  url "https://registry.npmjs.org/@iyowei/codd-cli/-/codd-cli-1.9.1.tgz"
-  sha256 "39b38125470e22c999e2452a2b18100966ad136791434e0629f94c9e63e87d62"
+  url "https://registry.npmjs.org/@iyowei/codd-cli/-/codd-cli-1.9.2.tgz"
+  sha256 "c1435555e3e054c0eedcb79e281e7b280f2f2069a1ec697d5de00dbca248b142"
   license "MIT"
 
   depends_on "bun"
@@ -14,7 +14,8 @@ class Codd < Formula
     libexec.install Dir["*"]
     (bin/"codd").write <<~SH
       #!/bin/sh
-      export CLIS_ENTRY_ARGV1="${CLIS_ENTRY_ARGV1:-$0}"
+      export CLIS_ENTRY_ARGV1="$0"
+      unset BUN_OPTIONS BUN_INSPECT_PRELOAD
       export CLIS_BUN_ISOLATED=1
       if [ "${1:-}" = "--" ]; then
         set -- -- "$@"

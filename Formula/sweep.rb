@@ -4,8 +4,8 @@
 class Sweep < Formula
   desc "Multi-toolchain workspace cleaner with safe trash support"
   homepage "https://github.com/iyowei/clis/tree/main/packages/sweep-cli"
-  url "https://registry.npmjs.org/@iyowei/sweep-cli/-/sweep-cli-1.3.1.tgz"
-  sha256 "ccf0c11799288bd2bb876b9d9ef309f82ab00269a9e9317672351b4c7f430736"
+  url "https://registry.npmjs.org/@iyowei/sweep-cli/-/sweep-cli-1.3.2.tgz"
+  sha256 "7de4fa3c0e7ac24bf0d1869a9b4b48eda4e2bc5fd73d21cb076b51108ac8235d"
   license "MIT"
 
   depends_on "bun"
@@ -14,7 +14,8 @@ class Sweep < Formula
     libexec.install Dir["*"]
     (bin/"sweep").write <<~SH
       #!/bin/sh
-      export CLIS_ENTRY_ARGV1="${CLIS_ENTRY_ARGV1:-$0}"
+      export CLIS_ENTRY_ARGV1="$0"
+      unset BUN_OPTIONS BUN_INSPECT_PRELOAD
       export CLIS_BUN_ISOLATED=1
       if [ "${1:-}" = "--" ]; then
         set -- -- "$@"
