@@ -4,8 +4,8 @@
 class Fan < Formula
   desc "Inspect and control Mac fan speeds via AppleSMC IOKit"
   homepage "https://github.com/iyowei/clis/tree/main/packages/fan-cli"
-  url "https://registry.npmjs.org/@iyowei/fan-cli/-/fan-cli-1.15.0.tgz"
-  sha256 "f0bec37ee56a88ab9bb05eacdeb4ef87b13b0e801ea5c95d02b5b17fbbabb077"
+  url "https://registry.npmjs.org/@iyowei/fan-cli/-/fan-cli-1.16.0.tgz"
+  sha256 "e6a8a512a836155349c452ff06b95b8ef1e98bb7e371445b13810098230e2455"
   license "MIT"
 
   depends_on "bun"
@@ -31,7 +31,8 @@ class Fan < Formula
       fan reads AppleSMC sensors directly without sudo (zero Python / Xcode CLT dependency).
       Your first persisted write (`fan set`, `fan max`, `fan min`, `fan auto`, or `fan boost <start> [full]`)
       elevates once via sudo to install the background LaunchDaemon (`com.iyowei.fan`) for active cooling
-      and reboot/wake restore. To release fans and remove the daemon before uninstalling, run:
+      (aggressive 45°C..63°C default; tune anytime via `fan boost`, e.g. `fan boost 55 80`) and reboot/wake
+      restore. To release fans and remove the daemon before uninstalling, run:
         fan auto --once && fan persist uninstall
     EOS
   end
