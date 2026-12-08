@@ -4,8 +4,8 @@
 class Wake < Formula
   desc "Subnet-aware Wake-on-LAN CLI with ordered SSH relay failover"
   homepage "https://github.com/iyowei/clis/tree/main/packages/wake-cli"
-  url "https://registry.npmjs.org/@iyowei/wake-cli/-/wake-cli-1.1.2.tgz"
-  sha256 "e06570ed0e008171e3febd24e7da5af512a3d4ff65cc465ddec5945546e96cc3"
+  url "https://registry.npmjs.org/@iyowei/wake-cli/-/wake-cli-1.1.3.tgz"
+  sha256 "acb81cd99b0db64235cf5b9a7737a181965651137771ffea4db33ee8c82b5457"
   license "MIT"
 
   depends_on "bun"

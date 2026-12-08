@@ -17,11 +17,11 @@ brew install iyowei/tap/wake
 
 | Formula | Version | Platforms | Description |
 | --- | --- | --- | --- |
-| [`codd`](https://github.com/iyowei/clis/tree/main/packages/codd-cli) | `1.10.0` | macOS / Linux | Template-driven MongoDB 9.0 provisioning generator for Podman and Helm |
+| [`codd`](https://github.com/iyowei/clis/tree/main/packages/codd-cli) | `1.10.1` | macOS / Linux | Template-driven MongoDB 9.0 provisioning generator for Podman and Helm |
 | [`fan`](https://github.com/iyowei/clis/tree/main/packages/fan-cli) | `1.16.1` | macOS | Inspect and control Mac fan speeds via AppleSMC IOKit |
-| [`rim`](https://github.com/iyowei/clis/tree/main/packages/rim-cli) | `1.1.0` | macOS / Linux | All-in-one black-box website audit and release gate CLI |
-| [`sweep`](https://github.com/iyowei/clis/tree/main/packages/sweep-cli) | `1.3.2` | macOS / Linux | Multi-toolchain workspace cleaner with safe trash support |
-| [`wake`](https://github.com/iyowei/clis/tree/main/packages/wake-cli) | `1.1.2` | macOS / Linux | Subnet-aware Wake-on-LAN CLI with ordered SSH relay failover |
+| [`rim`](https://github.com/iyowei/clis/tree/main/packages/rim-cli) | `1.1.1` | macOS / Linux | All-in-one black-box website audit and release gate CLI |
+| [`sweep`](https://github.com/iyowei/clis/tree/main/packages/sweep-cli) | `1.3.3` | macOS / Linux | Multi-toolchain workspace cleaner with safe trash support |
+| [`wake`](https://github.com/iyowei/clis/tree/main/packages/wake-cli) | `1.1.3` | macOS / Linux | Subnet-aware Wake-on-LAN CLI with ordered SSH relay failover |
 
 ## Upgrade
 
