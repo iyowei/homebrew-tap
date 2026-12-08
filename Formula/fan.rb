@@ -4,8 +4,8 @@
 class Fan < Formula
   desc "Inspect and control Mac fan speeds via AppleSMC IOKit"
   homepage "https://github.com/iyowei/clis/tree/main/packages/fan-cli"
-  url "https://registry.npmjs.org/@iyowei/fan-cli/-/fan-cli-1.16.0.tgz"
-  sha256 "e6a8a512a836155349c452ff06b95b8ef1e98bb7e371445b13810098230e2455"
+  url "https://registry.npmjs.org/@iyowei/fan-cli/-/fan-cli-1.16.1.tgz"
+  sha256 "a96b048b1545ffefccf4d2033e73cacae14b76e6833310283eca4cb3abf441bf"
   license "MIT"
 
   depends_on "bun"
