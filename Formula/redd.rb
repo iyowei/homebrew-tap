@@ -4,8 +4,8 @@
 class Redd < Formula
   desc "Template-driven Redis 8 provisioning generator for Podman and Helm"
   homepage "https://github.com/iyowei/clis/tree/main/packages/redd-cli"
-  url "https://registry.npmjs.org/@iyowei/redd-cli/-/redd-cli-1.0.0.tgz"
-  sha256 "e1c7883237e8cadb9b560baca9be8a9424b4af11831442c241f0b4e0b2751c43"
+  url "https://registry.npmjs.org/@iyowei/redd-cli/-/redd-cli-1.1.0.tgz"
+  sha256 "2f84d10bcb522ebae09d5196b2a6bebe4e6a535700d0ee05fb882174ecc99ec1"
   license "MIT"
 
   depends_on "bun"
