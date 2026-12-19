@@ -4,8 +4,8 @@
 class Codd < Formula
   desc "Template-driven MongoDB 9.0 provisioning generator for Podman and Helm"
   homepage "https://github.com/iyowei/clis/tree/main/packages/codd-cli"
-  url "https://registry.npmjs.org/@iyowei/codd-cli/-/codd-cli-1.11.0.tgz"
-  sha256 "9a9da80f094a39aa80ed2041ca537107be048dbd00977af2798ab1d731a64e44"
+  url "https://registry.npmjs.org/@iyowei/codd-cli/-/codd-cli-1.11.1.tgz"
+  sha256 "174e5c26404771aa75f6570c5fe461eacc99b6fc207d7d83960a69582569b934"
   license "MIT"
 
   depends_on "bun"
