@@ -4,8 +4,8 @@
 class Rim < Formula
   desc "All-in-one black-box website audit and release gate CLI"
   homepage "https://github.com/iyowei/clis/tree/main/packages/rim-cli"
-  url "https://github.com/iyowei/clis/releases/download/%40iyowei/rim-cli%401.3.0/rim-homebrew-1.3.0.tar.gz"
-  sha256 "a4b6a9497f1e920711ae207e0f087458314fbb15dedfcd44cf67e7e44aac450b"
+  url "https://github.com/iyowei/clis/releases/download/%40iyowei/rim-cli%401.3.1/rim-homebrew-1.3.1.tar.gz"
+  sha256 "39809315be486aef76e97cf04d7988611216cdf0f29b577319fa4304903ccc93"
   license "MIT"
 
   depends_on "bun"
